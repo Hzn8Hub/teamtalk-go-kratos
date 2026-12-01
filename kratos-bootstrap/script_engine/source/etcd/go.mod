@@ -1,0 +1,23 @@
+module github.com/tx7do/kratos-bootstrap/script_engine/source/etcd
+
+go 1.24.6
+
+replace (
+	github.com/tx7do/kratos-bootstrap/api => ../../../api
+	github.com/tx7do/kratos-bootstrap/script_engine => ../../
+)
+
+require (
+	github.com/tx7do/go-scripts v0.0.8
+	github.com/tx7do/kratos-bootstrap/api v0.0.45
+	github.com/tx7do/kratos-bootstrap/script_engine v0.0.7
+)
+
+require (
+	github.com/go-kratos/kratos/v2 v2.9.2 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
+)
+
+// TODO: 当 go-scripts/source/etcd 发布后，添加以下依赖:
+// require github.com/tx7do/go-scripts/source/etcd v0.0.0
+//	(以及 go.etcd.io/etcd/client/v3 等间接依赖)
